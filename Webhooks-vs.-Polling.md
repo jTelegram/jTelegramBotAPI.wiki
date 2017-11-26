@@ -6,4 +6,4 @@ Polling, by far, is the easiest to implement and most lightweight. You simply ju
 
 ## Benefits to Webhooks
 
-Webhooks are more efficient but come at a loss at a greater file size (+1MB from Vert.x) and a more complex setup process. They are a much better choice for popular bots and/or a multiple bot setup. Webhooks don't face a maximum throughput besides 100 connections max. per bot, which is more than capable to handle whatever load you throw at it. If you're dealing with a lot of traffic and using multiple bots, the benefits of Webhooks will be extremely evident over time. You can find our tutorial for webhooks here.
+Webhooks are more efficient but come at a loss at a greater file size (+1MB from Vert.x) and a more complex setup process. They are a much better choice for popular bots and/or a multiple bot setup. Webhooks don't face a maximum throughput besides 100 connections max. per bot, which is more than capable to handle whatever load you throw at it. If you're dealing with a lot of traffic and using multiple bots, the benefits of Webhooks will be extremely evident over time. You can find our tutorial for webhooks [here](Webhooks-Tutorial).

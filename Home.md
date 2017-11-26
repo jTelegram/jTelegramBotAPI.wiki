@@ -4,7 +4,7 @@ Here you'll find the utilities to both use and add to jTelegram. From this wiki,
 
 ## Getting Started
 
-At first, we have a bot registry. `TelegramBotRegistry` is the manager for all created bots under it. We will need to start by selecting our update method. For the sake of simplicity, we will be using Polling, however feel free to refer to our [Webhooks vs. Polling]() page for more information to make your decision.
+At first, we have a bot registry. `TelegramBotRegistry` is the manager for all created bots under it. We will need to start by selecting our update method. For the sake of simplicity, we will be using Polling, however feel free to refer to our [Webhooks vs. Polling](Webhooks-vs.-Polling) page for more information to make your decision.
 
 Now, let's start writing code! In this project, builders are _everywhere_, and of course, we will start by using one here.
 

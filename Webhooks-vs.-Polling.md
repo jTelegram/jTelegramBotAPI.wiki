@@ -2,7 +2,7 @@ While many can fight for days over their preferred method of updates, be it from
 
 ## Benefits to Long Polling
 
-Polling, by far, is the easiest to implement and most lightweight. You simply just pass in your options, and jTelegram will take care of it for you. However, you lose the ability of high throughput and lose the efficiency and speed that you would get with web hooks. If your bot isn't that popular and you want to get going ASAP, this option is definitely the way to go. You can find the setup process for long polling on our [Home Page](/home)
+Polling, by far, is the easiest to implement and most lightweight. You simply just pass in your options, and jTelegram will take care of it for you. However, you lose the ability of high throughput and lose the efficiency and speed that you would get with web hooks. If your bot isn't that popular and you want to get going ASAP, this option is definitely the way to go. You can find the setup process for long polling on our [Home Page](home)
 
 ## Benefits to Webhooks
 

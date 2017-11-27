@@ -4,6 +4,22 @@ Here you'll find the utilities to both use and add to jTelegram. From this wiki,
 
 ## Getting Started
 
+### Maven
+
+You can add this API as a dependency using Maven.
+
+```xml
+<dependencies>
+    <dependency>
+        <groupId>com.jtelegram</groupId>
+        <artifactId>jtelegrambotapi-core</artifactId>
+        <version>1.6.5</version>
+    </dependency>
+</dependencies>
+```
+
+### Starting the Registry
+
 At first, we have a bot registry. `TelegramBotRegistry` is the manager for all created bots under it. We will need to start by selecting our update method. For the sake of simplicity, we will be using Polling, however feel free to refer to our [Webhooks vs. Polling](Webhooks-vs.-Polling) page for more information to make your decision.
 
 Now, let's start writing code! In this project, builders are _everywhere_, and of course, we will start by using one here.
@@ -25,7 +41,7 @@ Now, let's start writing code! In this project, builders are _everywhere_, and o
 
 For more information on how you can customize polling, refer to [here](https://core.telegram.org/bots/api#getupdates).
 
-## Registering a Bot
+### Registering a Bot
 
 Now that you're done, it's time to register your bot. You can do that like so
 
@@ -44,7 +60,7 @@ Running this method will verify your api key to work, and remove any webhooks se
 
 Note that you can add as many bots as you want to the registry. At the moment, there is no easy way to remove your bot from the registry.
 
-## Listening for Events
+### Listening for Events
 
 When a user sends you a message, or a user is removed from a group, you want your bot to be able to easily react to these events and act accordingly. This is extremely easy with jTelegram, you can do it like so:
 
@@ -57,7 +73,7 @@ When a user sends you a message, or a user is removed from a group, you want you
 
 All the events that can be listened for can be found under the `org.jtelegram.api.event` package -- they vary from message event, to chat actions (new title, new photo, etc.), to payments.
 
-## Sending Requests
+### Sending Requests
 
 Requests are extremely simple, more often than not they will almost identically match the endpoints in the API but in upper camel case form.  They can be sent using the `TelegramBot` method:
 

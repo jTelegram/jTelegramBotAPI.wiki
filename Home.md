@@ -13,7 +13,7 @@ You can add this API as a dependency using Maven.
     <dependency>
         <groupId>com.jtelegram</groupId>
         <artifactId>jtelegrambotapi-core</artifactId>
-        <version>3.6.1</version>
+        <version>3.6.3</version>
     </dependency>
 </dependencies>
 ```

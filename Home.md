@@ -102,7 +102,7 @@ bot.perform(SendText.builder()
       .chatId(ChatId.from("@PavelDurov"))
       .text("Telegram is awesome!")
       .callback((message) -> {
-          System.out.println("Message successfully sent with id " + message.geMessageId())
+          System.out.println("Message successfully sent with id " + message.getMessageId())
       })
       .errorHandler((ex) -> {
           if (ex instanceof NetworkException) {
